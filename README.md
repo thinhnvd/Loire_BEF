@@ -15,11 +15,11 @@ Data and reproducible R code supporting the manuscript:
 
 ## Overview
 
-This repository contains the complete analytical workflow used to examine how longitudinal environmental gradients and dispersal shape phytoplankton taxonomic richness ($S$), Berger–Parker community dominance ($d$), and nutrient-based resource use efficiency ($\text{RUE}_{\text{TP}}$ and $\text{RUE}_{\text{TN}}$) along the River Loire (France).
+This repository contains the complete analytical workflow used to examine how longitudinal environmental gradients and dispersal shape phytoplankton taxonomic richness ($S$), Berger–Parker community dominance ($d$), and nutrient-based resource use efficiency RUE_TP and RUE_TN along the River Loire (France).
 
 The monitoring dataset spans **19 sampling stations** across a **740-km river continuum** from Malvalette (145 km from source) to Montjean (885 km from source), sampled monthly during the **March–October growing season across three hydrological years (2009–2011)** ($N = 454$ biological/RUE samples; $N = 447$ complete physicochemical rows for PCA).
 
-The master R script reproduces all statistical models, diagnostic and sensitivity analyses, main-text results (**Table 1**, **Figures 2–6**), and Supplementary Information outputs (**Tables S1–S11**, **Figures S1–S7**).
+The master R script reproduces all statistical models, diagnostic and sensitivity analyses, main-text results (**Figures 2–6**), and Supplementary Information outputs (**Tables S1–S11**, **Figures S1–S7**).
 
 ---
 
@@ -40,7 +40,10 @@ All CSV files use **semicolon delimiters (`;`) and comma decimal separators**, i
 * **Taxonomic richness ($S$):** `vegan::specnumber()` computed on the phytoplankton abundance matrix.
 * **Community dominance ($d$):** Abundance-based Berger–Parker index ($d = A_{\max} / A$), cross-checked against $1 - J$ (Pielou's evenness complement) and biomass-based Berger–Parker dominance.
 * **Resource use efficiency (RUE):** Dimensionless mass ratios after converting TP and TN from mg L⁻¹ to µg L⁻¹:
-  $$\ln(\text{RUE}_{\text{TP}}) = \ln\left(\frac{\text{Chl-}a\ [\mu\text{g L}^{-1}]}{\text{TP}\ [\mu\text{g L}^{-1}]}\right), \qquad \ln(\text{RUE}_{\text{TN}}) = \ln\left(\frac{\text{Chl-}a\ [\mu\text{g L}^{-1}]}{\text{TN}\ [\mu\text{g L}^{-1}]}\right)$$
+
+```math
+\ln(\mathrm{RUE}_{\mathrm{TP}}) = \ln\left(\frac{\mathrm{Chl}\text{-}a\ [\mu\mathrm{g\ L}^{-1}]}{\mathrm{TP}\ [\mu\mathrm{g\ L}^{-1}]}\right), \qquad \ln(\mathrm{RUE}_{\mathrm{TN}}) = \ln\left(\frac{\mathrm{Chl}\text{-}a\ [\mu\mathrm{g\ L}^{-1}]}{\mathrm{TN}\ [\mu\mathrm{g\ L}^{-1}]}\right)
+```
 
 ---
 
