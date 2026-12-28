@@ -86,11 +86,11 @@ The script sets `set.seed(123)` for deterministic posterior simulations (`mgcv::
 
 | Manuscript Item | Script Section | Output File(s) |
 | :--- | :--- | :--- |
-| **Figure 2** (Longitudinal Chl-*a*, $S$, and $d$) | Section 10 | `outputs/figures/Figure_2_Longitudinal_Chl_S_d.{png,pdf}` |
-| **Figure 3** (Longitudinal $\text{RUE}_{\text{TP}}$, $\text{RUE}_{\text{TN}}$, and DIN:TP) | Section 10 | `outputs/figures/Figure_3_Longitudinal_RUE_DINTP.{png,pdf}` |
-| **Figure 4** (Adjusted population-averaged BEF GAMs) | Section 5 | `outputs/figures/Figure_4_BEF_GAMs.{png,pdf,tiff}` |
-| **Figure 5** (Environmental PCA biplot & PC1 vs. distance) | Section 3 | `outputs/figures/Figure_5_PCA_Distance.{png,pdf}` |
-| **Figure 6** (`corCAR1` LMMs linking $\text{PC1}_z$ to $S$, $d$, and RUE) | Section 4 | `outputs/figures/Figure_6_LMM_PC1_Effects.{png,pdf}` |
+| **Figure 2** (Longitudinal Chl-*a*, $S$, and $d$) | Section 10 | `Figure_2_Longitudinal_Chl_S_d.{png,pdf}` |
+| **Figure 3** (Longitudinal $`\mathrm{RUE}_{\mathrm{TP}}`$, $`\mathrm{RUE}_{\mathrm{TN}}`$, and DIN:TP) | Section 10 | `Figure_3_Longitudinal_RUE_DINTP.{png,pdf}` |
+| **Figure 4** (Adjusted population-averaged BEF GAMs) | Section 5 | `Figure_4_BEF_GAMs.{png,pdf,tiff}` |
+| **Figure 5** (Environmental PCA biplot & PC1 vs. distance) | Section 3 | `Figure_5_PCA_Distance.{png,pdf}` |
+| **Figure 6** (`corCAR1` LMMs linking $\text{PC1}_z$ to $S$, $d$, and RUE) | Section 4 | `Figure_6_LMM_PC1_Effects.{png,pdf}` |
 
 ### Supplementary Information
 
@@ -108,13 +108,13 @@ The script sets `set.seed(123)` for deterministic posterior simulations (`mgcv::
 | **Table S10** (Dominance–RUE curve shape, first derivatives & consistency) | Section 7 | `Table_S10a_Dominance_Derivatives.csv` – `Table_S10d_Dominance_Group_Smooths.csv` |
 | **Table S11** (Full LMM coefficients, non-linearity/interactions & residual diagnostics) | Section 4B | `Table_S11a_LMM_Full_Coefs.csv` – `Table_S11d_LMM_Hetero_Sensitivity.csv` |
 | **Auxiliary tables** (DIN:TP stoichiometry, RUE ratio-free/biomass checks, ecological-group GAMs) | Sections 1C, 9, 11 | `Table_Aux_DIN_TP_Summary.csv`, `Table_Aux_RUE_Ratio_Sensitivity.csv`, `Table_Aux_Ecological_Groups_GAM.csv` |
-| **Figure S1** (GAM sensitivity to basis dimension $k \in \{4, 6, 8, 10, 12\}$) | Section 5B | `outputs/figures/Figure_S1_GAM_k_Sensitivity.png` |
-| **Figure S2** (Longitudinal physicochemical profiles) | Section 10 | `outputs/figures/Figure_S2_Longitudinal_Environment.{png,tiff}` |
-| **Figure S3** (Spatial correlograms & within-station temporal ACF) | Section 8 | `outputs/figures/Figure_S3_Autocorrelation_Diagnostics.png` |
-| **Figure S4** (Single-predictor vs. joint $S + s(d)$ GAM curves) | Section 6 | `outputs/figures/Figure_S4_Joint_GAM_Effects.png` |
-| **Figure S5** (First derivatives, saturation thresholds & year/section consistency) | Section 7 | `outputs/figures/Figure_S5_Dominance_Shape_Consistency.png` |
-| **Figure S6** (`corCAR1` LMM residual normality & homoscedasticity) | Section 4B | `outputs/figures/Figure_S6_LMM_Diagnostics.png` |
-| **Figure S7** (Ecological group longitudinal turnover & RUE) | Section 11 | `outputs/figures/Figure_S7_Ecological_Groups.png` |
+| **Figure S1** (GAM sensitivity to basis dimension $k \in \{4, 6, 8, 10, 12\}$) | Section 5B | `Figure_S1_GAM_k_Sensitivity.png` |
+| **Figure S2** (Longitudinal physicochemical profiles) | Section 10 | `Figure_S2_Longitudinal_Environment.{png,tiff}` |
+| **Figure S3** (Spatial correlograms & within-station temporal ACF) | Section 8 | `Figure_S3_Autocorrelation_Diagnostics.png` |
+| **Figure S4** (Single-predictor vs. joint $S + s(d)$ GAM curves) | Section 6 | `Figure_S4_Joint_GAM_Effects.png` |
+| **Figure S5** (First derivatives, saturation thresholds & year/section consistency) | Section 7 | `Figure_S5_Dominance_Shape_Consistency.png` |
+| **Figure S6** (`corCAR1` LMM residual normality & homoscedasticity) | Section 4B | `Figure_S6_LMM_Diagnostics.png` |
+| **Figure S7** (Ecological group longitudinal turnover & RUE) | Section 11 | `Figure_S7_Ecological_Groups.png` |
 
 ---
 
