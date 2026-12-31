@@ -1,12 +1,12 @@
-# Mass effects and downstream species sorting drive contrasting diversity– and dominance–ecosystem functioning relationships in river phytoplankton
+# Mass effects and species sorting as potential drivers of negative richness–function and positive, saturating dominance–function relationships in large river phytoplankton
 
 [![License: MIT](https://img.shields.io/badge/Code_License-MIT-blue.svg)](LICENSE)
 [![License: CC BY 4.0](https://img.shields.io/badge/Data_License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
 Data and reproducible R code supporting the manuscript:
 
-> **Nguyễn Vũ Đức Thịnh**, Evangelia Smeti, Zoltán Botta-Dukát, Robert Ptacnik, Flórián Tóth\*, & Andras Abonyi\* (2026). *Mass effects and downstream species sorting drive contrasting diversity– and dominance–ecosystem functioning relationships in river phytoplankton*. Basic and Applied Ecology. DOI:  
-> (\*shared last authors)
+> **Nguyễn Vũ Đức Thịnh**, Evangelia Smeti, Zoltán Botta-Dukát, Robert Ptacnik, Flórián Tóth, & Andras Abonyi (2026). *Mass effects and species sorting as potential drivers of negative richness–function and positive, saturating dominance–function relationships in large river phytoplankton*. Basic and Applied Ecology. DOI:  
+
 
 **Corresponding author:** Nguyễn Vũ Đức Thịnh (thinh.nguyenvuduc@ecolres.hu)  
 **Repository:** https://github.com/thinhnvd/Loire_BEF
@@ -122,7 +122,7 @@ The script sets `set.seed(123)` for deterministic posterior simulations (`mgcv::
 
 * **Physicochemical monitoring data:** Provided by the Loire–Bretagne Water Authority (*Agence de l'Eau Loire-Bretagne*, AELB).
 * **Phytoplankton community data:** Originally published in Abonyi et al. (2012) and expanded across the 2009–2011 monitoring period, with counting assistance from Anne Marie Lançon and Maria Leitão (Bi-Eau Consultancy, Angers, France).
-* **Funding:** Open access funding provided by the HUN-REN Centre for Ecological Research, Hungary. Writing of A.A. was supported by the National Research, Development and Innovation Office, Hungary (FK_142485 project). N.V.D.T. was also supported by the EKÖP-26 University Research Scholarship Program of the Ministry of Science and Technology from the source of the National Research, Development and Innovation Fund (EKÖP-26-3-II-ELTE-20260575).
+* **Funding:** Open access funding provided by the MTA Centre for Ecological Research, Hungary. Work of A.A. was supported by the National Research, Development and Innovation Office, Hungary (FK_142485 project). N.V.D.T. was also supported by the EKÖP-26 University Research Scholarship Program of the Ministry of Science and Technology from the source of the National Research, Development and Innovation Fund (EKÖP-26-3-II-ELTE-20260575).
 
 ---
 
